@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+data/biometrics_inventory.csv
+data/cefas_sampling_points.csv
+data/cefas_sampling_summary.csv
+data/*.gpkg
+data/bas_data/hits_misses_pi_SD043_SD044_BAS.csv
+data/vliz_data/vliz_sampling_locations.csv

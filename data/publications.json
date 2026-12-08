@@ -1,0 +1,50 @@
+[
+  {
+    "title": "The Plankton Imager and Continuous Plankton Recorder observations provide complementary insights into copepod dynamics across spatial scales",
+    "authors": "Scott et al.",
+    "source": "ICES Journal of Marine Science, 2026",
+    "url": "https://doi.org/10.1093/icesjms/fsag168"
+  },
+  {
+    "title": "Plankton imager 10 monitoring in the southern North Sea: an open workflow for classification, morphometry and DwC-A publication",
+    "authors": "Mortelmans et al.",
+    "source": "Frontiers in Marine Science, 2026",
+    "url": "https://doi.org/10.3389/fmars.2026.1882482"
+  },
+  {
+    "title": "PlanktoShare: A large (50k+) and FAIR learning set for the Plankton Imager (Pi-10) for the Greater North Sea and NE Atlantic, based on a new flexible classification protocol",
+    "authors": "van Walraven et al.",
+    "source": "Earth System Science Data Discussions, 2026 (preprint)",
+    "url": "https://doi.org/10.5194/essd-2026-215"
+  },
+  {
+    "title": "The Plankton Imager (Pi-10): An imaging instrument for automated and continuous zooplankton data collection",
+    "authors": "Scott et al.",
+    "source": "bioRxiv, 2025 (preprint)",
+    "url": "https://doi.org/10.1101/2025.01.27.635045"
+  },
+  {
+    "title": "RAPID: real-time automated plankton identification dashboard using Edge AI at sea",
+    "authors": "Pitois et al.",
+    "source": "Frontiers in Marine Science, 2025",
+    "url": "https://doi.org/10.3389/fmars.2024.1513463"
+  },
+  {
+    "title": "In situ automated imaging, using the Plankton Imager, captures temporal variations in mesozooplankton using the Celtic Sea as a case study",
+    "authors": "Scott et al.",
+    "source": "Journal of Plankton Research, 2021",
+    "url": "https://doi.org/10.1093/plankt/fbab018"
+  },
+  {
+    "title": "A first approach to build and test the Copepod Mean Size and Total Abundance (CMSTA) ecological indicator using in-situ size measurements from the Plankton Imager (PI)",
+    "authors": "Pitois et al.",
+    "source": "Ecological Indicators, 2021",
+    "url": "https://doi.org/10.1016/j.ecolind.2020.107307"
+  },
+  {
+    "title": "Comparison of a cost-effective integrated plankton sampling and imaging instrument with traditional systems for mesozooplankton sampling in the Celtic Sea",
+    "authors": "Pitois et al.",
+    "source": "Frontiers in Marine Science, 2018",
+    "url": "https://doi.org/10.3389/fmars.2018.00005"
+  }
+]

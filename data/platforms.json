@@ -1,0 +1,10 @@
+[
+  {"name":"RV Cefas Endeavour","institution":"Cefas","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"RV Zirfaea","institution":"Rijkswaterstaat","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"RV Tridens II","institution":"Rijkswaterstaat","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"RV Simon Stevin","institution":"VLIZ","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"RRS Sir David Attenborough","institution":"British Antarctic Survey","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"RV Egon P.","institution":"DTU Aqua","kind":"Research vessel","status":"Operational status to be confirmed"},
+  {"name":"Western Channel Observatory L4","institution":"Plymouth Marine Laboratory","kind":"Observatory site","status":"Deployment status to be confirmed"},
+  {"name":"Flexible monitoring container","institution":"NIOZ","kind":"Container deployment","status":"Deployment status to be confirmed"}
+]

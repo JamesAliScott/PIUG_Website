@@ -39,20 +39,27 @@
   };
 
   const loadConfiguration = async () => {
+    const contact = document.getElementById("contact-reveal");
     try {
-      const response = await fetch("data/site-config.json");
+      const response = await fetch("data/site-config.json", { cache: "no-cache" });
       if (!response.ok) throw new Error(`Request failed (${response.status})`);
       const config = await response.json();
-      const contact = document.getElementById("contact-link");
-      const placeholder = document.getElementById("contact-placeholder");
       const draftNote = document.getElementById("draft-data-note");
-      if (contact) {
-        contact.textContent = `${config.contact_label || "Contact the group"} ↗`;
-        contact.href = config.contact_url || "#join";
+      if (contact && config.contact_email) {
+        contact.disabled = false;
+        contact.addEventListener("click", () => {
+          const link = document.createElement("a");
+          link.className = "button button-light";
+          link.href = `mailto:${config.contact_email}`;
+          link.textContent = config.contact_email;
+          contact.replaceWith(link);
+          link.focus();
+        });
       }
-      if (placeholder) placeholder.textContent = config.contact_placeholder || "Contact details: To be confirmed.";
+      if (contact && !config.contact_email) contact.textContent = "Contact email unavailable";
       if (draftNote) draftNote.textContent = config.draft_data_note || "Draft data note to be confirmed.";
     } catch (error) {
+      if (contact) contact.textContent = "Contact email unavailable";
       console.error("Unable to load site configuration:", error);
     }
   };

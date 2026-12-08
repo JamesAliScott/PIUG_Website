@@ -30,8 +30,8 @@ The converter refuses to overwrite an existing public CSV. It uses the local Cef
 
 - Add or edit organizations in `data/institutions.json`. Coordinates are approximate institution locations, not instrument or sampling locations. Keep the `review_note`; obtain PIUG approval before publication.
 - Add publications in `data/publications.json`, including their source, authors and HTTPS link. Label preprints as such.
-- Update the membership terms placeholders in `index.html` when agreed by the group.
-- Edit contact and draft-data text in `data/site-config.json`. Do not add a personal address without explicit approval.
+- Update the participation agreement in `index.html` when agreed by the group.
+- Edit the click-to-reveal contact email and draft-data text in `data/site-config.json`. The address is public in the site data even before it is revealed on the page.
 - Update the activities and explanatory copy in `index.html`; site styles are in `css/styles.css` and browser behavior is in `js/`.
 
 ## GitHub Pages deployment
@@ -51,4 +51,4 @@ The converter refuses to overwrite an existing public CSV. It uses the local Cef
 - Confirm resource links, contact arrangements, partner wording, and any meeting/publication materials are approved for public use.
 - Keep the prepared points out of the public branch until data governance approval is complete, if approval is pending.
 
-Institution names, locations and platform associations are drawn from the supplied project brief and still require partner review. Institution public URLs are left blank unless supplied directly; the Plankton Analytics link was supplied in the brief. No PIUG public contact address was present in the supplied materials, so the editable contact configuration remains a placeholder.
+Institution names, locations and platform associations are drawn from the supplied project brief and still require partner review. Institution public URLs are left blank unless supplied directly; the Plankton Analytics link was supplied in the brief.

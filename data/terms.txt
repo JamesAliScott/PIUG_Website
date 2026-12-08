@@ -1,0 +1,48 @@
+Plankton Imager User Group Participation Agreement
+1. Purpose
+The Plankton Imager User Group (PIUG) promotes collaboration, knowledge exchange, data sharing and best practice among parties using or supporting Plankton Imager systems (e.g. Pi-10).
+The Group operates on principles of trust, reciprocity, mutual benefit and respect for members' intellectual property and data.
+
+2. Membership
+Membership is open to organisations or individual researchers operating, developing or supporting Plankton Imager systems, especially the Pi-10 system. Membership is subject to approval by the Steering Committee.
+Membership does not confer ownership, access, use or licensing rights over resources belonging to other members.
+
+3. Data and Intellectual property
+All data, intellectual property (IP) and resources remain the property of the originating parties unless otherwise agreed in writing.
+This includes, but is not limited to:
+Image libraries, annotations and training datasets
+Classifiers and machine-learning models
+Software, processing workflows and documentation
+Environmental, biological and associated datasets
+Membership does not grant rights to reproduce, redistribute, modify, commercialise or develop derivative products from another member's resources without prior written permission.
+
+5. Sharing of Resources
+.Resources shared within PIUG may only be used for purposes authorised by the contributing parties.
+Unless expressly permitted in writing, members must not:
+Share resources with third parties or upload them to public repositories
+Use resources for commercial purposes
+Retrain, redistribute or develop derivative classifiers or models
+
+
+7. Confidentiality
+Members must respect the confidentiality of information shared within PIUG, including technical developments, unpublished results, funding opportunities and strategic or commercial plans.
+Confidential information must not be disclosed outside authorised parties and/or personnel without the originating member's permission.
+
+8. Publications and Scientific Collaboration
+Members are encouraged to collaborate on scientific outputs.
+Where shared data, resources or intellectual contributions support publications, appropriate acknowledgement, citation or co-authorship should be agreed in advance.
+Unpublished data must not be published without written consent by the party generating the data and results.
+
+9. Joint Funding Activities
+Participation in PIUG does not confer rights to join funding proposals or commercially exploit resources developed by other members.
+Members must not misuse confidential information or appropriate proposal concepts shared within the Group.
+Joint funding or commercial activities involving members' resources require separate agreements between the relevant parties.
+
+11. Withdrawal and Termination
+Upon leaving the Plankton Imager User Group (PIUG):
+Ownership of all previously shared resources remains unchanged;
+Access to restricted resources may be withdrawn;
+Confidentiality obligations remain in force.
+
+12. Governance
+A Steering Committee will oversee membership, management of shared resources, dispute resolution and periodic review of this Agreement. The Steering Committee members are published and updated on the PIUG homepage.

@@ -1,5 +1,5 @@
 (() => {
-  const colors = { BAS: "#865488", Cefas: "#12677a", WMR: "#dd7559", VLIZ: "#89752a" };
+  const colors = { BAS: "#865488", Cefas: "#12677a", WMR: "#004d00", VLIZ: "#89752a" };
   const sources = [
     ["BAS", "data/bas_data/sampling_points.csv"],
     ["Cefas", "data/cefas_data/sampling_points.csv"],

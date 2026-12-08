@@ -120,7 +120,7 @@ h1 em, .join-grid h2 em { color: var(--teal); font-style: normal; }
 .map-caption { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; color: #647a80; border-top: 1px solid var(--line); font-size: 10px; }
 .map-caption > span:first-child { display: flex; align-items: center; gap: 7px; }
 .legend-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
-.legend-bas { margin-left: 10px; background: #865488; }.legend-cefas { margin-left: 10px; background: #12677a; }.legend-wmr { margin-left: 10px; background: #dd7559; }.legend-vliz { margin-left: 10px; background: #89752a; }
+.legend-bas { margin-left: 10px; background: #865488; }.legend-cefas { margin-left: 10px; background: #12677a; }.legend-wmr { margin-left: 10px; background: #004d00; }.legend-vliz { margin-left: 10px; background: #89752a; }
 .legend-member { background: var(--teal); }.legend-partner { background: var(--coral); }.legend-involved { background: var(--gold); }.legend-density { width: 12px; height: 12px; background: #de7558; box-shadow: 0 0 0 4px rgba(222,117,88,.19); }
 .institution-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); max-height: 290px; overflow: auto; border-top: 1px solid var(--line); }
 .institution-row { display: grid; grid-template-columns: 31px 1fr auto; gap: 10px; align-items: start; min-width: 0; padding: 13px 15px; color: var(--ink); border: 0; border-right: 1px solid #e1e6e1; border-bottom: 1px solid #e1e6e1; background: transparent; text-align: left; cursor: pointer; }
